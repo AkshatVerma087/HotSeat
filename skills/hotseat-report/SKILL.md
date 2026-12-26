@@ -1,6 +1,6 @@
 ---
-name: report
-description: Scores the latest mock interview from /start and writes a detailed report with stronger answers, README or resume lines to fix, and a practice plan. Use when the user runs /report, says "HotSeat report", or asks how they did in the project interview.
+name: hotseat-report
+description: Scores the latest mock interview from /hotseat-start and writes a detailed report with stronger answers, README or resume lines to fix, and a practice plan. Use when the user runs /hotseat-report or asks how they did in the project interview.
 ---
 
 # Report
@@ -9,7 +9,7 @@ Goal: tell the user honestly how they did, prove it with their own words, and sh
 
 ## Works in any agent
 
-- When you tell the user to run another HotSeat command, write it the way this agent runs skills: `/start` in most agents, `$start` in Codex, `@start` in OpenCode. If you are not sure, tell them to say "HotSeat start".
+- When you name another HotSeat command, write it the way this agent runs skills: `/hotseat-start` in most agents, `$hotseat-start` in Codex, `@hotseat-start` in OpenCode. If you are not sure, tell the user to say "use hotseat-start".
 - Use whatever tools this agent has for listing, searching and reading files. If it only has a shell, use read-only commands that suit the user's system, including Windows.
 - If you cannot read the project's files at all, say so and stop. Do not guess what the project contains.
 
@@ -36,7 +36,7 @@ Goal: tell the user honestly how they did, prove it with their own words, and sh
 6. **Rewrite the three weakest answers.** Write each the way this user could say it aloud: first person, 3 to 6 sentences, true to their code. Where the project itself has a gap, the better answer admits it and says how to fix it.
 7. **List wording to fix.** For each README or resume claim that was Weak or Unsupported, or that the user could not defend, give the current line and an honest replacement.
 8. **Make a practice plan** of 3 to 5 actions, most useful first. Each one names a file to study, something to fix in the project, or an answer to practise aloud.
-9. **Compare with the last report**, if `.interview/report-*.md` exists: what went up, what went down, what is still weak. Compare scores only when the level is the same.
+9. **Compare with the last report**, if `.interview/report-*.md` exists: what went up, what went down, what is still weak. Compare overall scores only when the level and style are the same and both were full interviews. After a retry, compare topic by topic: old score, new score.
 10. **Save** to `.interview/report-<same date and time as the session>.md`, using the template. Then reply in the short format.
 
 ## Gotchas
@@ -60,7 +60,7 @@ Goal: tell the user honestly how they did, prove it with their own words, and sh
 
 ```markdown
 # Interview report
-Date: <date> | Level: <level> | Role: <role> | Focus: <area> | <full or partial>
+Date: <date> | Level: <level> | Role: <role> | Style: <style> | Focus: <area> | <full, partial or retry>
 
 ## Score: <n>/100
 <sum> out of <5 x topics>, from <n> topics. <2 sentences: the main strength and the main problem.>
@@ -97,11 +97,11 @@ Keep it under 150 words:
 1. `Score: <n>/100` and one sentence on what it means.
 2. The strongest topic and the weakest topic, one line each.
 3. The first thing to practise.
-4. End with: "Full report saved to `<path>`. Run `/start` again after practising to see if your score improves."
+4. End with: "Full report saved to `<path>`. After practising, run `/hotseat-retry` to be asked again about your weak topics."
 
 ## If stuck
 
-- **No session file:** check whether the interview is in this conversation. If not, tell the user to run `/start` first and stop.
+- **No session file:** check whether the interview is in this conversation. If not, tell the user to run `/hotseat-start` first and stop.
 - **Only one or two topics answered:** give the feedback, but say that it is too little for a reliable score.
 - **The code changed since the interview:** judge the answers against the commit in the notes if you can see it. If not, say which scores may be affected.
 - **Cannot write files:** give the full report in the chat.

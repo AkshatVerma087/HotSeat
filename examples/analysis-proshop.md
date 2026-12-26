@@ -1,6 +1,6 @@
 # Project analysis
 
-> Sample made by following the /analyse steps by hand on https://github.com/bradtraversy/proshop_mern.
+> Sample made by following the `/hotseat-analyse` steps by hand on https://github.com/bradtraversy/proshop_mern.
 
 Date: 2026-12-26 | Commit: 1d20b5b
 

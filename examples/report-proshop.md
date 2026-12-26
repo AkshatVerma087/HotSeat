@@ -2,7 +2,7 @@
 
 > Sample only. The answers are invented to show the format. The code details come from https://github.com/bradtraversy/proshop_mern. A real interview would cover more topics.
 
-Date: 2026-12-26 | Level: fresher | Role: full-stack developer | Focus: Architecture | partial
+Date: 2026-12-26 | Level: fresher | Role: full-stack developer | Style: product company | Focus: Architecture | partial
 
 ## Score: 52/100
 13 out of 25, from 5 topics. You know how the parts connect. You struggle when asked what the server checks and why.
