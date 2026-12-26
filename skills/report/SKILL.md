@@ -1,11 +1,17 @@
 ---
 name: report
-description: Scores the latest mock interview from /start and writes a detailed report with stronger answers, README or resume lines to fix, and a practice plan. Use when the user runs /report or asks how they did in the project interview.
+description: Scores the latest mock interview from /start and writes a detailed report with stronger answers, README or resume lines to fix, and a practice plan. Use when the user runs /report, says "HotSeat report", or asks how they did in the project interview.
 ---
 
 # Report
 
 Goal: tell the user honestly how they did, prove it with their own words, and show exactly how to improve.
+
+## Works in any agent
+
+- When you tell the user to run another HotSeat command, write it the way this agent runs skills: `/start` in most agents, `$start` in Codex, `@start` in OpenCode. If you are not sure, tell them to say "HotSeat start".
+- Use whatever tools this agent has for listing, searching and reading files. If it only has a shell, use read-only commands that suit the user's system, including Windows.
+- If you cannot read the project's files at all, say so and stop. Do not guess what the project contains.
 
 ## Steps
 

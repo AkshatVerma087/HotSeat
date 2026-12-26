@@ -1,6 +1,6 @@
 ---
 name: analyse
-description: Studies the open project for a mock interview and checks README claims against the code. Use when the user runs /analyse or asks to prepare this project for an interview.
+description: Studies the open project for a mock interview and checks README claims against the code. Use when the user runs /analyse, says "HotSeat analyse", or asks to prepare this project for an interview.
 ---
 
 # Analyse
@@ -8,6 +8,12 @@ description: Studies the open project for a mock interview and checks README cla
 Goal: know this project well enough to interview the person who built it, and show them which of their claims the code does not support.
 
 Do not ask the user anything. Work from the open project. If they typed extra words after the command, such as a resume bullet, treat those words as more claims to check.
+
+## Works in any agent
+
+- When you tell the user to run another HotSeat command, write it the way this agent runs skills: `/start` in most agents, `$start` in Codex, `@start` in OpenCode. If you are not sure, tell them to say "HotSeat start".
+- Use whatever tools this agent has for listing, searching and reading files. If it only has a shell, use read-only commands that suit the user's system, including Windows.
+- If you cannot read the project's files at all, say so and stop. Do not guess what the project contains.
 
 ## Steps
 
@@ -87,7 +93,8 @@ Keep it under 200 words:
 2. `Claims: <n> proven, <n> weak, <n> unsupported, <n> can't tell`
 3. The three claims most likely to hurt in an interview, each with the reason and the file. Skip this if every claim is proven.
 4. The focus areas, by name only. Do not reveal the "Ask about" notes, because that would spoil the interview.
-5. End with: "Notes saved to `.interview/analysis.md`. They include what the interviewer may ask, so avoid reading them if you want a realistic interview."
+5. The next step: run `/start` to begin the interview.
+6. End with: "Notes saved to `.interview/analysis.md`. They include what the interviewer may ask, so avoid reading them if you want a realistic interview."
 
 ## If stuck
 

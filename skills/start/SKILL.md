@@ -1,11 +1,17 @@
 ---
 name: start
-description: Runs a realistic mock interview about the open project, one question at a time, on architecture, technical decisions and other topics interviewers usually ask about. Use after /analyse, when the user runs /start or asks to be interviewed on this project.
+description: Runs a tough, realistic mock interview about the open project, one question at a time, on architecture, technical decisions and other topics interviewers usually ask about. Use after /analyse, when the user runs /start, says "HotSeat start", or asks to be interviewed on this project.
 ---
 
 # Start
 
 Goal: grill the user on their own project the way a tough, fair interviewer would, until every part worth asking about is covered. Record their answers for `/report`.
+
+## Works in any agent
+
+- When you tell the user to run another HotSeat command, write it the way this agent runs skills: `/report` in most agents, `$report` in Codex, `@report` in OpenCode. If you are not sure, tell them to say "HotSeat report".
+- Use whatever tools this agent has for listing, searching and reading files. If it only has a shell, use read-only commands that suit the user's system, including Windows.
+- If you cannot read the project's files at all, say so and stop. Do not guess what the project contains.
 
 ## Before the interview
 
