@@ -1,0 +1,12 @@
+# Interview notes stay private
+.interview/
+
+# Local agent files
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.agents/
+
+# System files
+.DS_Store
+Thumbs.db
